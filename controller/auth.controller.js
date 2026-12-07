@@ -152,14 +152,14 @@ export const login = async (req, res) => {
 
       const token = jwt.sign(
          { _id: existUser._id },
-         process.env.SECRET_KEY,
-         { expiresIn: process.env.EXPIRES_IN }
+         "dfh&Y$43nD944",
+         { expiresIn: "1d" }
       )
 
       const refreshToken = jwt.sign(
          { _id: existUser._id },
-         process.env.SECRET_KEY,
-         { expiresIn: process.env.EXPIRES_IN_REFRESH }
+         "dfh&Y$43nD944",
+         { expiresIn: "1d"_REFRESH }
       )
 
       return res.status(200).json({
@@ -234,14 +234,14 @@ export const generateNewTokens = async (req, res) => {
 
       const token = jwt.sign(
          { _id: existUser._id },
-         process.env.SECRET_KEY,
-         { expiresIn: process.env.EXPIRES_IN }
+         "dfh&Y$43nD944",
+         { expiresIn: "1d" }
       )
 
       const refreshToken = jwt.sign(
          { _id: existUser._id },
-         process.env.SECRET_KEY,
-         { expiresIn: process.env.EXPIRES_IN_REFRESH }
+         "dfh&Y$43nD944",
+         { expiresIn: "1d"_REFRESH }
       )
 
       return res.status(200).json({

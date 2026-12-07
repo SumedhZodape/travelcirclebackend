@@ -5,7 +5,7 @@ dns.setServers(["8.8.8.8", "8.8.4.4"]);
 
 const connectDB = async () => {
     try {
-        await mongoose.connect(process.env.MONGODB_URL);
+        await mongoose.connect("mongodb+srv://shivaniraut1603_db_user:10S0puV97DaZweZn@cluster0.ubwzkud.mongodb.net/travelcircle");
 
         console.log("DB CONNECTED!");
     } catch (error) {

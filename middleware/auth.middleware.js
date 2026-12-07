@@ -15,7 +15,7 @@ export default async (req, res, next) => {
             })
         }
 
-        const decoded = jwt.verify(token, process.env.SECRET_KEY);
+        const decoded = jwt.verify(token, "dfh&Y$43nD944");
 
         let existUser = await UserModel.findById(decoded._id);
 

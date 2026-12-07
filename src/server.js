@@ -42,7 +42,7 @@ io.use(async (socket, next)=>{
             return next(new Error("Authorization token is requried!"))
         }
 
-        const decode = jwt.verify(token, process.env.SECRET_KEY);
+        const decode = jwt.verify(token, "dfh&Y$43nD944");
 
         const existUser = await UserModel.findById(decode._id);
 
