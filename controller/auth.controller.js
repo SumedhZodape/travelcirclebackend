@@ -159,7 +159,7 @@ export const login = async (req, res) => {
       const refreshToken = jwt.sign(
          { _id: existUser._id },
          "dfh&Y$43nD944",
-         { expiresIn: "1d"_REFRESH }
+         { expiresIn: "7d" }
       )
 
       return res.status(200).json({
@@ -241,7 +241,7 @@ export const generateNewTokens = async (req, res) => {
       const refreshToken = jwt.sign(
          { _id: existUser._id },
          "dfh&Y$43nD944",
-         { expiresIn: "1d"_REFRESH }
+         { expiresIn: "7d" }
       )
 
       return res.status(200).json({
