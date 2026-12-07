@@ -13,7 +13,7 @@ import TripRequestModel from '../models/TripRequest.model.js';
 import MessageModel from '../models/Message.model.js';
 
 
-const PORT = process.env.PORT || 500;
+const PORT = 300;
 
 
 const httpServer = http.createServer(app)
